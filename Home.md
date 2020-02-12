@@ -9,6 +9,7 @@ Welcome to the semesterprojekt4 wiki!
 * Gruppen skal udvælge Scrum Master.
 * Gennemgå de forskellige gruppemedlemmers systemer fra foregående projekt.
 * Projektinitiering
+
 **Referat:**
 * Vi snakkede overordnet om projekt.
 * Der er opnået konsensus ift., at rollen som Scrum Master uddelegeres til alle gruppemedlemmer med hver sin periode. .
