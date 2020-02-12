@@ -4,6 +4,7 @@ Welcome to the semesterprojekt4 wiki!
 **Tilstedeværende: Samir, Qadar, Mehmed, Jakob**
 
 ** Skribent: Samir Al Idrissi **
+
 **Agenda: **
 * Gruppen skal udvælge Scrum Master.
 * Gennemgå de forskellige gruppemedlemmers systemer fra foregående projekt.
