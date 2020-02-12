@@ -3,7 +3,7 @@ Welcome to the semesterprojekt4 wiki!
 ### Dato: 12.02.2020
 **Tilstedeværende:** Samir, Qadar, Mehmed, Jakob
 
-**Skribent: Samir Al Idrissi**
+**Skribent:** Samir Al Idrissi
 
 **Agenda:**
 * Gruppen skal udvælge Scrum Master.
